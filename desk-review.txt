@@ -1,0 +1,2 @@
+Review: Include weekly practice.
+2 Record three short commit IDs at 
